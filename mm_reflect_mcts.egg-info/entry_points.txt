@@ -1,0 +1,6 @@
+[console_scripts]
+mmr-eval = mmr.scripts.evaluate:main
+mmr-generate = mmr.scripts.generate_reflection_data:main
+mmr-infer = mmr.scripts.infer:main
+mmr-train-grpo = mmr.scripts.train_grpo:main
+mmr-train-sft = mmr.scripts.train_sft:main

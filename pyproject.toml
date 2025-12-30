@@ -1,0 +1,25 @@
+ [project]
+ name = "mm-reflect-mcts"
+ version = "0.1.0"
+ description = "Multimodal reasoning with MCTS-based reflection data generation, SFT+reflection training, and GRPO."
+ readme = "README.md"
+ requires-python = ">=3.10"
+ dependencies = [
+   "torch>=2.2.0",
+   "transformers>=4.45.0",
+   "accelerate>=0.33.0",
+   "numpy>=1.26.0",
+   "pillow>=10.0.0",
+   "tqdm>=4.66.0",
+ ]
+ 
+ [project.scripts]
+ mmr-generate = "mmr.scripts.generate_reflection_data:main"
+ mmr-train-sft = "mmr.scripts.train_sft:main"
+ mmr-train-grpo = "mmr.scripts.train_grpo:main"
+ mmr-infer = "mmr.scripts.infer:main"
+ mmr-eval = "mmr.scripts.evaluate:main"
+ 
+ [build-system]
+ requires = ["setuptools>=68", "wheel"]
+ build-backend = "setuptools.build_meta"
